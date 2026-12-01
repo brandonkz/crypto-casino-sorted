@@ -1,0 +1,52 @@
+# GitHub Pages (Jekyll) build settings.
+# Files below stay in the repo for the local/nightly automation but are NOT
+# published to cryptocasinosorted.com. Patterns match at any depth.
+exclude:
+  # Jekyll defaults (a custom list replaces them)
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  # Internal notes, docs, logs and shell/python scripts
+  - "*.md"
+  - "*.log"
+  - "*.sh"
+  - "*.py"
+  - "*backup*"
+  - package.json
+  - package-lock.json
+  # Reports, dumps and research output
+  - "seo-fix-report-*.json"
+  - "*-dump.json"
+  - crypto-casino-intel
+  - crypto-casinos
+  - twitter-content
+  - scripts
+  - tools
+  - data/clean-stats.json
+  - data/intel-alerts.json
+  - data/competitor-intel.json
+  # Node data-collection / upload scripts (not used by any page)
+  - daily-export.sh
+  - export-deposits-csv.js
+  - fetch-daily-deposits.js
+  - fetch-defillama-data.js
+  - fetch-gambling-protocols.js
+  - fetch-multi-chain-bets.js
+  - fetch-multichain.js
+  - fetch-real-bets.js
+  - fetch-wallet-data.js
+  - generate-dashboard-data.js
+  - generate-dashboard-summary.js
+  - generate-dashboard.js
+  - generate-live-analytics.js
+  - monitor-deposits-efficient.js
+  - monitor-deposits.js
+  - scan-gambler-pnl.js
+  - simple-sheets-upload.js
+  - sync-intel-monitor.js
+  - sync-live-casino-data.js
+  - track-to-sheets.js
+  - upload-sheets-api.js
+  - verify-offers.js
+  - whale-watch.js

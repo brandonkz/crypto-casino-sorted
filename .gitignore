@@ -7,3 +7,9 @@ data/deposits-*.csv
 data/deposits-all.csv
 dashboard-live.html
 offer-verification-report.md
+
+# Locally generated logs, reports and dumps (never publish)
+*.log
+seo-fix-report-*.json
+*-dump.json
+*.pre-*-backup
