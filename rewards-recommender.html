@@ -1131,17 +1131,18 @@
     }
 
     function rateLabel(op) {
+      const pct = (rate) => Math.round(Number(rate) * 1000) / 10;
       if (op.rakeback_form === 'zero_edge') {
         return '100% RTP on eligible games';
       }
       if (hasRate(op.rate_min) && hasRate(op.rate_max) && Number(op.rate_min) !== Number(op.rate_max)) {
-        return `${Math.round(op.rate_min * 100)}-${Math.round(op.rate_max * 100)}% ${op.rakeback_form}`;
+        return `${pct(op.rate_min)}-${pct(op.rate_max)}% ${op.rakeback_form}`;
       }
       if (hasRate(op.rate_max) && !hasRate(op.rate_min)) {
-        return `up to ${Math.round(op.rate_max * 100)}% ${op.rakeback_form}`;
+        return `up to ${pct(op.rate_max)}% ${op.rakeback_form}`;
       }
       if (hasRate(op.rate_min)) {
-        return `${Math.round(op.rate_min * 100)}% ${op.rakeback_form}`;
+        return `${pct(op.rate_min)}% ${op.rakeback_form}`;
       }
       if (!hasRate(op.effective_rate)) return 'Rate not published';
       return `${Math.round(op.effective_rate * 1000) / 10}% effective`;
