@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-08",
   "items": [
     {
       "casino": "BC.Game",
@@ -275,6 +275,83 @@
       "source_status": "browser_verified",
       "source_monitor": "manual",
       "source_note": "Browser check 2026-11-25 of https://gamdom.com/promotions/welcome-offer: \"Enjoy an instant rakeback, boosted to 15% during your first week\"; activate on the Rewards page, 6 hours to claim once it appears, 7 days of boosted returns; available to new players for the first 6 hours after registration. Matches the Gamdom Rewards help article."
+    },
+    {
+      "casino": "Metaspins",
+      "offer": "100% bonus up to 2,500 USDT on your first deposit",
+      "promoCode": "No code shown",
+      "wagering": "40x bonus wagering within 7 days, $5 max bet per spin with an active bonus, first deposit only. Slots count 100%, game shows 50%; live casino, table games, video poker and crash-style games count 0%. Check live terms.",
+      "kyc": "Check live terms",
+      "geo": "Check live terms",
+      "angle": "Single first-deposit match, checked 7 Dec 2026",
+      "includeInCalculator": true,
+      "url": "https://metaspins.com/promotions/casino-welcome-bonus/",
+      "isAffiliate": false,
+      "source_url": "https://metaspins.com/promotions/casino-welcome-bonus/",
+      "source_terms": [
+        "100% up to 2,500 USDT",
+        "40x",
+        "7 days"
+      ],
+      "calculator": {
+        "deposit": 100,
+        "bonusPercent": 100,
+        "bonusCap": 2500,
+        "wagerMultiple": 40,
+        "wagerBase": "bonus",
+        "maxBet": 5,
+        "gameType": "96.0"
+      },
+      "source_last_checked": "2026-12-07",
+      "source_status": "browser_verified",
+      "source_monitor": "manual",
+      "source_note": "Browser check 2026-12-07 of https://metaspins.com/promotions/casino-welcome-bonus/: \"100% up to 2,500 USDT Welcome Bonus\"; terms: bonus wagered at least 40x within 7 days, max bet $5 per spin with active bonus, claimable for 60 days after signup. The page <title> still says \"100% up to 1 BTC\" (stale SEO title); the body and T&Cs say 2,500 USDT. The terms also say the welcome offer may vary for players using an affiliate referral scheme. Calculator model: 40x on the bonus only, slots at 96% RTP; non-slot games contribute less or nothing."
+    },
+    {
+      "casino": "Goated",
+      "offer": "100% first-deposit bonus up to $1,000 (35x deposit + bonus, $10 max bet, claim via Live Support before betting)",
+      "promoCode": "No code shown",
+      "wagering": "35x rollover on deposit + bonus, with each bet counting by game edge (wager x game edge / 0.04). Sportsbook bets do not count. $10 max bet while the rollover runs. $20 minimum deposit. Claim via Live Support (Bonuses > First Deposit Bonus) before placing any bet. Check live terms.",
+      "kyc": "Check live terms",
+      "geo": "Check live terms",
+      "angle": "First-deposit match with edge-weighted rollover, checked 7 Dec 2026",
+      "includeInCalculator": false,
+      "url": "https://www.goated.com/help/article/16424322-100-first-deposit-bonus-up-to-1-000-usd",
+      "isAffiliate": false,
+      "source_url": "https://www.goated.com/help/article/16424322-100-first-deposit-bonus-up-to-1-000-usd",
+      "source_terms": [
+        "100% match on your first deposit",
+        "$1,000",
+        "$20 USD",
+        "35x",
+        "$10 per wager"
+      ],
+      "source_last_checked": "2026-12-07",
+      "source_status": "browser_verified",
+      "source_monitor": "manual",
+      "source_note": "Browser check 2026-12-07 of the Goated help article (dated 6 Dec 2026): 100% match on the first deposit up to $1,000, $20 minimum deposit, claimed through Live Support before any bet, rollover (deposit + bonus) x 35, a $1,000 deposit giving a $70,000 rollover target, bets counting by game edge (Wager x (Game Edge / 0.04)), sportsbook wagers not counting, $10 max bet during rollover, VIP rewards and affiliate commissions halved while the bonus is active. Kept out of the bonus calculators because the edge-weighted rollover cannot be modelled with a flat wagering multiple."
+    },
+    {
+      "casino": "Stake",
+      "offer": "Instant rakeback access: 3.5% of the house edge back on every game, unlocked by entering a valid affiliate code within 24 hours of sign-up",
+      "promoCode": "Check live",
+      "wagering": "Not a deposit bonus. Rakeback is 3.5% of the house edge on casino games, and 3.5% of the theoretical value of sportsbook bets using a default 3% house edge. Enter a valid affiliate code on the offers page within 24 hours of opening the account. Check live terms.",
+      "kyc": "Check live terms",
+      "geo": "Check live terms",
+      "angle": "Instant access to the Bronze-level rakeback for new players, checked 7 Dec 2026",
+      "includeInCalculator": false,
+      "url": "https://help.stake.com/en/articles/5091363-how-to-get-my-welcome-offer",
+      "isAffiliate": false,
+      "source_url": "https://help.stake.com/en/articles/5091363-how-to-get-my-welcome-offer",
+      "source_terms": [
+        "3.5% of the house edge",
+        "valid affiliate code",
+        "24 hours"
+      ],
+      "source_last_checked": "2026-12-07",
+      "source_status": "browser_verified",
+      "source_monitor": "manual",
+      "source_note": "Browser check 2026-12-07 of https://help.stake.com/en/articles/5091363-how-to-get-my-welcome-offer: the welcome offer gives instant access to the rakeback normally unlocked at Bronze; it is unlocked by entering a valid affiliate code within 24 hours of opening the account and pays 3.5% of the house edge back on every game (example: 1 BTC wagered on a 2% edge game returns 0.0007 BTC). The rakeback rate matches https://help.stake.com/en/articles/4821738-what-is-rakeback. This is not a deposit match, so it stays out of the bonus calculators."
     }
   ]
 }
