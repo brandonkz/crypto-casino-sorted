@@ -1007,7 +1007,7 @@
     context.fillText('cryptocasinosorted.com', width / 2, footerTop + 22);
     context.font = '10px Inter, sans-serif';
     context.fillStyle = 'rgba(255,255,255,0.55)';
-    context.fillText('Commercial links • Byline distinguishes editorial from visitor rankings • 18+ only', width / 2, footerTop + 40);
+    context.fillText('Commercial links • Byline distinguishes editorial from visitor rankings', width / 2, footerTop + 40);
     context.fillStyle = 'rgba(255,255,255,0.42)';
     context.fillText('Logos belong to their owners', width / 2, footerTop + 56);
     context.textAlign = 'start';

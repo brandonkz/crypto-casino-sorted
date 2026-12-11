@@ -170,7 +170,7 @@ function trustFooter(depth) {
     <nav>
       ${links}
     </nav>
-    <span>18+ only. Gamble responsibly.</span>
+    <span>Gamble responsibly.</span>
   </div>
 </footer>`;
 }
@@ -575,8 +575,8 @@ ${trustFooter()}
     <h2>Updates</h2>
     <p>This policy may be updated as the site changes. The current version was last updated on ${today}.</p>`);
 
-  page("responsible-gambling.html", "Responsible Gambling", "Responsible gambling guidance, 18+ notice and support links for crypto casino players.", `
-    <p class="lead">CryptoCasinoSorted is for adults only. You must be 18+ and legally allowed to gamble in your jurisdiction.</p>
+  page("responsible-gambling.html", "Responsible Gambling", "Responsible gambling guidance and support links for crypto casino players.", `
+    <p class="lead">CryptoCasinoSorted is for adults only. You must be legally allowed to gamble in your jurisdiction.</p>
     <h2>Get help</h2>
     <p>If gambling is causing stress, debt, secrecy or loss of control, stop playing and speak to a support organisation. Useful resources include <a href="https://www.begambleaware.org/" rel="nofollow noopener">BeGambleAware</a> and <a href="https://www.gamcare.org.uk/" rel="nofollow noopener">GamCare</a>.</p>
     <h2>Self-exclusion</h2>
