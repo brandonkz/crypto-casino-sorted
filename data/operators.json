@@ -54,7 +54,7 @@
       "type": "incumbent",
       "licence": "Anjouan",
       "confidence": "public",
-      "positioning": "GambleFi casino with house-edge rakeback, Rewards Calendar claims, RLB boosts and Rollbot NFT Rollback.",
+      "positioning": "GambleFi casino with Reloads, Bonus drops, Rank-up and Monthly rewards, 100% rakeback on 0% edge Originals, and RLB/Rollbot rakeback.",
       "best_for": [
         "high"
       ],
@@ -68,12 +68,12 @@
       "rate_min": 0.05,
       "rate_max": 0.15,
       "effective_rate": 0.05,
-      "settlement": "Base rakeback is claimable every 30 minutes; official blog says 50% is credited immediately and 50% is added to the Rewards Calendar over 3 days.",
+      "settlement": "Reloads: claim a 5%–20% share once every 24 hours; 100% Rakeback (0% edge Originals) and RLB/Rollbot rakeback claim every 30 minutes.",
       "reward_page_url": "https://rollbit.com/rewards",
       "reward_page_label": "Rollbit Rewards",
       "affiliate_url": "https://rollbit.com/referral/brandonkz",
-      "offer_summary": "Official Rollbit blog and GitBook whitepaper evidence support 5% rakeback on house edge, 30-minute claims, Rewards Calendar claim windows, timed +10%/+15% Rakeboosts, RLB holding boosts up to +10%, and Rollbot Rollback that replaces the standard RLB path when assigned. Use 5% house-edge rakeback as the conservative baseline.",
-      "reset_behaviour": "Rakeback can be claimed every 30 minutes; calendar claims open at midnight, 08:00 and 16:00 UTC; daily, weekly and monthly bonuses are personalised and calendar-based.",
+      "offer_summary": "The official rewards page checked 16 Dec 2026 lists Reloads, a Bonus drop, a Rank-up reward where play at 0% edge does not count, a Monthly bonus, 100% Rakeback on 0% edge Originals, and RLB and Rollbot rakeback on third-party casino games, sportsbook and 1% edge Originals, with sportsbook counting 30% of house edge. The stored 5% house-edge baseline is from older sources and is not stated on the current page.",
+      "reset_behaviour": "Reloads every 24 hours; rakeback every 30 minutes; Bonus drop runs on a countdown; Monthly bonus when awarded.",
       "vip_host_entry": "Still researching; do not model public host access from current sources.",
       "transparency": 60,
       "friction": 55,
@@ -82,11 +82,11 @@
       "gamification": 90,
       "watch_out": "RLB and Rollbot boosts add token/NFT price risk, assigned Rollbots switch the account to Rollback only, and daily, weekly, monthly and rank-up bonuses use personalised formulas that are not calculator-clean.",
       "source_url": "https://rollbit.com/rewards",
-      "source_last_checked": "2026-09-12",
-      "source_status": "official_blog_markdown_whitepaper_verified_app_blocked",
+      "source_last_checked": "2026-12-16",
+      "source_status": "Rewards page was readable on 16 Dec 2026 and checked",
       "source_monitor": "manual",
       "source_browser_attempt": "2026-10-28",
-      "source_browser_note": "/rewards is a login wall; page title only says \"Up to 70% Rewards, Instant Rakeback\". Not re-verified."
+      "source_browser_note": "https://rollbit.com/rewards was readable on 16 Dec 2026 and checked. The page lists Reloads, Bonus drop, Rank-up reward, Monthly bonus, 100% Rakeback on 0% edge Originals, and RLB and Rollbot rakeback. It no longer shows a Rewards Calendar."
     },
     {
       "id": "roobet",
